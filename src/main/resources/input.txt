@@ -1,0 +1,1 @@
+First   sentence with [some very long text] inside. Second  sentence here. Third [short] one.
